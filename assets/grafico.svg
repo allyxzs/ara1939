@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 398" font-family="sans-serif">
+<rect width="900" height="398" fill="#07090d"/>
+<text x="40" y="48" font-size="28" font-weight="bold" fill="#f8fafc">Compost Kitchen Notebook</text>
+<text x="40" y="96" font-size="17" fill="#cbd5e1">Vegetable peels</text>
+<rect x="300" y="78" width="520" height="24" rx="8" fill="#f87171"/>
+<text x="832" y="96" font-size="17" fill="#f8fafc">2.4</text>
+<text x="40" y="140" font-size="17" fill="#cbd5e1">Dry leaves</text>
+<rect x="300" y="122" width="477" height="24" rx="8" fill="#f87171"/>
+<text x="789" y="140" font-size="17" fill="#f8fafc">2.2</text>
+<text x="40" y="184" font-size="17" fill="#cbd5e1">Grass clippings</text>
+<rect x="300" y="166" width="390" height="24" rx="8" fill="#f87171"/>
+<text x="702" y="184" font-size="17" fill="#f8fafc">1.8</text>
+<text x="40" y="228" font-size="17" fill="#cbd5e1">Shredded cardboard</text>
+<rect x="300" y="210" width="260" height="24" rx="8" fill="#f87171"/>
+<text x="572" y="228" font-size="17" fill="#f8fafc">1.2</text>
+<text x="40" y="272" font-size="17" fill="#cbd5e1">Coffee grounds</text>
+<rect x="300" y="254" width="173" height="24" rx="8" fill="#f87171"/>
+<text x="485" y="272" font-size="17" fill="#f8fafc">0.8</text>
+<text x="40" y="316" font-size="17" fill="#cbd5e1">Meat scraps</text>
+<rect x="300" y="298" width="108" height="24" rx="8" fill="#f87171"/>
+<text x="420" y="316" font-size="17" fill="#f8fafc">0.5</text>
+<text x="40" y="360" font-size="17" fill="#cbd5e1">Eggshells</text>
+<rect x="300" y="342" width="65" height="24" rx="8" fill="#f87171"/>
+<text x="377" y="360" font-size="17" fill="#f8fafc">0.3</text>
+</svg>
