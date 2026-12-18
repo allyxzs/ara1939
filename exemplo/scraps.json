@@ -1,0 +1,19 @@
+{
+  "scraps": [
+    {
+      "name": "Vegetable peels",
+      "kind": "green",
+      "kg": 2.0
+    },
+    {
+      "name": "Dry leaves",
+      "kind": "brown",
+      "kg": 2.5
+    },
+    {
+      "name": "Coffee grounds",
+      "kind": "green",
+      "kg": 0.5
+    }
+  ]
+}
